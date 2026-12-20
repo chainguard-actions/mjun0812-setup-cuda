@@ -1,6 +1,16 @@
 {
   "owner": "mjun0812",
   "repo": "setup-cuda",
-  "version": "",
-  "url": "https://github.com/mjun0812/setup-cuda"
+  "version": "v1.7.1",
+  "commit_sha": "94da7f1d2c1268330acf9308e31ce974203d52be",
+  "url": "https://github.com/mjun0812/setup-cuda",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/mjun0812/setup-cuda/v1.7.1/sha256-e79bca9f8e971d637d252981f8bf097b5313e79f43b0189f0d5fade14a83abda.tar.gz",
+    "sha256": "e79bca9f8e971d637d252981f8bf097b5313e79f43b0189f0d5fade14a83abda",
+    "size_bytes": 1340732
+  }
 }

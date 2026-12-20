@@ -16,6 +16,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.6.0 | [`v1.6.0`](https://github.com/chainguard-actions/mjun0812-setup-cuda/tree/v1.6.0) | [`e4d1e9e`](https://github.com/mjun0812/setup-cuda/commit/e4d1e9e5c1d5170845a413aca7fac330ea5efe6e) | [`HARDENING.md`](https://github.com/chainguard-actions/mjun0812-setup-cuda/blob/v1.6.0/HARDENING.md) |
 | v1.6.1 | [`v1.6.1`](https://github.com/chainguard-actions/mjun0812-setup-cuda/tree/v1.6.1) | [`1385c9d`](https://github.com/mjun0812/setup-cuda/commit/1385c9d208aa47022281dd26b67c614f6885eba0) | [`HARDENING.md`](https://github.com/chainguard-actions/mjun0812-setup-cuda/blob/v1.6.1/HARDENING.md) |
 | v1.7.0 | [`v1.7.0`](https://github.com/chainguard-actions/mjun0812-setup-cuda/tree/v1.7.0) | [`547cb8d`](https://github.com/mjun0812/setup-cuda/commit/547cb8dbfd301e3d1d75e35a35750aefac3dbe33) | [`HARDENING.md`](https://github.com/chainguard-actions/mjun0812-setup-cuda/blob/v1.7.0/HARDENING.md) |
+| v1.7.1 | [`v1.7.1`](https://github.com/chainguard-actions/mjun0812-setup-cuda/tree/v1.7.1) | [`94da7f1`](https://github.com/mjun0812/setup-cuda/commit/94da7f1d2c1268330acf9308e31ce974203d52be) | [`HARDENING.md`](https://github.com/chainguard-actions/mjun0812-setup-cuda/blob/v1.7.1/HARDENING.md) |
 
 ## Privacy
 
